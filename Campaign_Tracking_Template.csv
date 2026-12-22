@@ -1,0 +1,1 @@
+customer_reference,model_version,score_date,churn_probability,risk_band,randomized_group,offer_type,offer_cost,contact_date,offer_accepted,service_status_at_follow_up,churned_within_follow_up_window,follow_up_date,complaint_or_opt_out,notes

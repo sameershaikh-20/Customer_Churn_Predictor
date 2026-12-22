@@ -1,0 +1,6 @@
+Top customers (%),Customers selected,Actual churners found,Precision,Recall,Lift
+5,33,32,0.97,0.33,6.67
+10,67,58,0.87,0.6,5.95
+20,133,79,0.59,0.81,4.08
+30,200,81,0.4,0.84,2.78
+50,334,85,0.25,0.88,1.75
